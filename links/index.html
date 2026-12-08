@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09151b"><title>Synapse ONE Games</title><meta name="description" content="Independent games from Synapse ONE: Salvage Station, Luma and Margin Runner on Google Play."><meta property="og:title" content="Synapse ONE Games"><meta property="og:description" content="Small moments. Big worlds."><meta property="og:image" content="https://marikarx.github.io/links/assets/logo.webp"><link rel="canonical" href="https://marikarx.github.io/links/"><link rel="icon" href="assets/logo.webp" type="image/webp">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09151b"><title>Synapse ONE Games</title><meta name="description" content="Independent games from Synapse ONE: Salvage Station, Luma, Margin Runner, PaintPath and Prism Spell on Google Play."><meta property="og:title" content="Synapse ONE Games"><meta property="og:description" content="Small moments. Big worlds."><meta property="og:image" content="https://marikarx.github.io/links/assets/logo.webp"><link rel="canonical" href="https://marikarx.github.io/links/"><link rel="icon" href="assets/logo.webp" type="image/webp">
 <style>
 :root{color-scheme:dark;--bg:#09151b;--card:#10222a;--ink:#f3ebdb;--muted:#aab9b9;--gold:#ffbe77;--teal:#71c8c3;--line:#ffffff1c}
 *{box-sizing:border-box}
@@ -21,6 +21,9 @@ h1{font:normal 30px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.02em;m
 .play{grid-column:1/-1;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:#18232a;font-weight:700;font-size:15px;border-radius:10px;padding:13px 16px;transition:background .2s}
 .play:hover{background:#ffd5a8}
 .play small{font-weight:600;opacity:.75}
+.play.jam{background:var(--teal)}
+.play.jam:hover{background:#9adcd8}
+.section{margin:28px 0 12px;text-align:center;color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 footer{margin-top:28px;text-align:center;font-size:12px;color:#7d999d}
 footer a{color:var(--teal)}
 </style></head>
@@ -30,6 +33,12 @@ footer a{color:var(--teal)}
 <li class="game"><img src="assets/salvage-station.webp" alt="" width="72" height="72"><h2>Salvage Station: Space Merge</h2><p>Merge space junk and bring a dead station back to life.</p><a class="play" data-pkg="com.synapseone.spacemerge" data-game="salvage_station" href="https://play.google.com/store/apps/details?id=com.synapseone.spacemerge&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlinks%26utm_campaign%3Dsalvage_station">Get it on Google Play <small>Free</small></a></li>
 <li class="game"><img src="assets/luma.webp" alt="" width="72" height="72"><h2>Luma: A Little Lightwork</h2><p>Guide light through mirrors and prisms to wake a quiet observatory.</p><a class="play" data-pkg="com.synapseone.luma" data-game="luma" href="https://play.google.com/store/apps/details?id=com.synapseone.luma&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlinks%26utm_campaign%3Dluma">Get it on Google Play <small>14 chambers free</small></a></li>
 <li class="game"><img src="assets/margin-runner.webp" alt="" width="72" height="72"><h2>Margin Runner</h2><p>Draw, erase and fold your way through a 42-page notebook platformer.</p><a class="play" data-pkg="com.synapseone.marginrunner" data-game="margin_runner" href="https://play.google.com/store/apps/details?id=com.synapseone.marginrunner&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlinks%26utm_campaign%3Dmargin_runner">Get it on Google Play <small>Chapter 1 free</small></a></li>
+<li class="game"><img src="assets/paintpath.webp" alt="" width="72" height="72"><h2>PaintPath</h2><p>Learn to paint step by step, from first shapes to Van Gogh and Hokusai.</p><a class="play" data-pkg="com.synapseone.paintpath" data-game="paintpath" href="https://play.google.com/store/apps/details?id=com.synapseone.paintpath&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlinks%26utm_campaign%3Dpaintpath">Get it on Google Play <small>First lessons free</small></a></li>
+<li class="game"><img src="assets/prism-spell.webp" alt="" width="72" height="72"><h2>Prism Spell</h2><p>Match elemental gems and restore sanctuaries in a moonlit fantasy world.</p><a class="play" data-pkg="com.synapseone.prismspell" data-game="prism_spell" href="https://play.google.com/store/apps/details?id=com.synapseone.prismspell&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlinks%26utm_campaign%3Dprism_spell">Get it on Google Play <small>Free</small></a></li>
+</ul>
+<p class="section">Game jam</p>
+<ul class="games">
+<li class="game"><img src="assets/bait.webp" alt="" width="72" height="72"><h2>Bait</h2><p>Six hours of dark, an old boat and a sea monster. Made in four days for Epic's AI MegaJam 2026.</p><a class="play jam" href="https://itch.io/jam/2026-epic-ai-megajam/rate/5351490">Play and rate on itch.io <small>Windows</small></a></li>
 </ul>
 <footer><p><a href="../">Synapse One studio</a> · <a href="mailto:info@synapse-one.com">info@synapse-one.com</a></p></footer>
 </main>
@@ -37,7 +46,7 @@ footer a{color:var(--teal)}
 // ?src=tiktok (or youtube, instagram...) becomes utm_source on every Play link.
 (function(){
   var src = (new URLSearchParams(location.search).get('src') || 'web').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32) || 'web';
-  document.querySelectorAll('a.play').forEach(function(a){
+  document.querySelectorAll('a.play[data-pkg]').forEach(function(a){
     var ref = 'utm_source=' + src + '&utm_medium=links&utm_campaign=' + a.dataset.game;
     a.href = 'https://play.google.com/store/apps/details?id=' + a.dataset.pkg + '&referrer=' + encodeURIComponent(ref);
   });
